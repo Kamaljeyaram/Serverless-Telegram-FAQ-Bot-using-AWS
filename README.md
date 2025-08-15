@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Serverless Telegram FAQ Bot using AWS
 
 A simple, serverless FAQ bot built with AWS Lambda, API Gateway, DynamoDB, and integrated with Telegram.
@@ -362,4 +362,4 @@ Your bot is now running! Open Telegram, find your bot, and start asking it quest
 -   `note.py`: A script to seed the DynamoDB `FAQTable` with sample questions and answers.
 -   `test.py`: The main Telegram bot client. It polls for new messages from users and uses the FAQ API to get answers.
 -   `README.md`: This file.
->>>>>>> 2dff53d (v1)
+
